@@ -1,1 +1,9 @@
-pytest
+torch>=1.13.0
+torchvision>=0.18.0
+numpy>=1.21.0
+scipy>=1.7.0
+matplotlib>=3.5.0
+pytorch-lightning>=1.8.0
+pytest>=7.0.0
+pytest-cov>=3.0.0
+scikit-learn>=1.0.0
